@@ -1,1 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+*.egg-info/
+*.egg
+*.log
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+.venv*/
+.venv*/
+
+# Build / packaging
+build/
+dist/
+pip-wheel-metadata/
+
+# Byte-compiled / caches
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE / editor
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Env and secrets
 .env
+.env.*
+!.env.example
+
+# Local data
+*.sqlite3
+*.db
+
+# Logs
+logs/
+*.log
